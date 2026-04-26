@@ -1,0 +1,10 @@
+:root { --accent: #ffc107; --bg: #0d0d0d; }
+body { background-color: var(--bg); color: #f2f2f2; font-family: 'Courier New', Courier, monospace; }
+.navbar { border-bottom: 2px solid var(--accent); background: #000 !important; }
+.card { background: #1a1a1a; border: 1px solid #333; border-radius: 0; transition: 0.3s; }
+.card:hover { border-color: var(--accent); transform: scale(1.02); }
+.news-img { height: 180px; object-fit: cover; filter: sepia(30%) brightness(80%); }
+.card-title { color: var(--accent); font-size: 0.9rem; font-weight: bold; }
+.source-tag { font-size: 0.6rem; border: 1px solid var(--accent); padding: 2px 5px; color: var(--accent); }
+.btn-download { background: var(--accent); color: #000; font-weight: bold; border-radius: 0; }
+.status-badge { font-size: 0.7rem; letter-spacing: 2px; }
